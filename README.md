@@ -71,6 +71,7 @@ Resources for long-term travelers and remote professionals taking advantage of P
 
 - [Poland Business Harbour / National Visa Portal (Gov.pl)](https://www.gov.pl/) - Official government portal for IT professionals, startup founders, and skilled remote workers seeking residency.
 - [HubHub Warsaw](https://hubhub.com/) - Popular premium coworking and innovation community space located in central business districts.
+- [PolandRent Rent Index](https://polandrent.com/rent-index) - Free English-language city and district asking-rent benchmarks for comparing longer-stay housing budgets; dated samples and methodology, not short-stay quotes or total housing costs.
 
 ## Safety & Emergency Services
 
